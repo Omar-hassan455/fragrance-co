@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragrance Co.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="sale-bar">
+        🎉 <span>SALE ON NOW</span> — Buy Any 2, Get 1 FREE (cheapest item) &nbsp;|&nbsp; Stacks automatically!
+    </div>
+
+    <nav>
+        <div class="logo">Fragrance Co.</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-icons">
+            <a href="wishlist.html">📋 Wishlist <span id="wishlist-count">0</span></a>
+            <a href="cart.html">🛒 Cart <span id="cart-count">0</span></a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Premium Fragrances for Men</h1>
+        <p>Signature scents crafted for the modern man</p>
+    </section>
+
+    <div class="container">
+
+        <div class="custom-banner">
+            <div>
+                <h3>Can't find the perfect scent?</h3>
+                <p>Mix your own notes and build a perfume that is truly yours.</p>
+            </div>
+            <a href="custom.html" class="custom-banner-btn">Build Your Own →</a>
+        </div>
+
+        <div class="promo-banner">
+            <div class="promo-banner-icon">🎁</div>
+            <div class="promo-banner-text">
+                <h3>Buy 2 Get 1 FREE — Limited Time Offer!</h3>
+                <p>Add <strong>3 items</strong> to your cart and the cheapest one is automatically free. Got 6? Get <strong>2 free</strong>. Got 9? Get <strong>3 free</strong>. It stacks!</p>
+            </div>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="woody">Woody</button>
+            <button class="filter-btn" data-filter="fresh">Fresh</button>
+            <button class="filter-btn" data-filter="aromatic">Aromatic</button>
+        </div>
+
+        <div class="products-grid">
+
+
+            <div class="product-card" data-id="1" data-name="Bleu de Chanel" data-type="woody" data-price="99">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/bleu de chanel.jpg" alt="Bleu de Chanel"></div>
+                <div class="product-info">
+                    <p class="product-name">Bleu de Chanel</p>
+                    <p class="product-type">Woody</p>
+                    <div class="product-footer">
+                        <span class="product-price">$99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="2" data-name="One Million" data-type="fresh" data-price="85">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/one million.jpg" alt="One Million"></div>
+                <div class="product-info">
+                    <p class="product-name">One Million</p>
+                    <p class="product-type">Fresh</p>
+                    <div class="product-footer">
+                        <span class="product-price">$85</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="3" data-name="Stronger With You" data-type="aromatic" data-price="79">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/armani.jpg" alt="Stronger With You"></div>
+                <div class="product-info">
+                    <p class="product-name">Stronger With You</p>
+                    <p class="product-type">Aromatic</p>
+                    <div class="product-footer">
+                        <span class="product-price">$79</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="4" data-name="Tom Ford Black" data-type="woody" data-price="105">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/tom-ford.jpg" alt="Tom Ford Black"></div>
+                <div class="product-info">
+                    <p class="product-name">Tom Ford Black</p>
+                    <p class="product-type">Woody</p>
+                    <div class="product-footer">
+                        <span class="product-price">$105</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="5" data-name="Dylan Blue" data-type="fresh" data-price="75">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/dylan blue.webp" alt="Dylan Blue"></div>
+                <div class="product-info">
+                    <p class="product-name">Dylan Blue</p>
+                    <p class="product-type">Fresh</p>
+                    <div class="product-footer">
+                        <span class="product-price">$75</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="6" data-name="Laurent Myself" data-type="aromatic" data-price="89">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/laurent myslf.jpg" alt="Laurent Myself"></div>
+                <div class="product-info">
+                    <p class="product-name">Laurent Myself</p>
+                    <p class="product-type">Aromatic</p>
+                    <div class="product-footer">
+                        <span class="product-price">$89</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="7" data-name="Sauvage" data-type="aromatic" data-price="78">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/sauvage.webp" alt="Sauvage"></div>
+                <div class="product-info">
+                    <p class="product-name">Sauvage</p>
+                    <p class="product-type">Aromatic</p>
+                    <div class="product-footer">
+                        <span class="product-price">$78</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="8" data-name="Acqua di Gio" data-type="fresh" data-price="110">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/acqua-di-gio.jpg" alt="Acqua di Gio"></div>
+                <div class="product-info">
+                    <p class="product-name">Acqua di Gio</p>
+                    <p class="product-type">Fresh</p>
+                    <div class="product-footer">
+                        <span class="product-price">$110</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="9" data-name="Milano" data-type="fresh" data-price="100">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/milano.webp" alt="Milano"></div>
+                <div class="product-info">
+                    <p class="product-name">Milano</p>
+                    <p class="product-type">Fresh</p>
+                    <div class="product-footer">
+                        <span class="product-price">$100</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="10" data-name="Valentino" data-type="aromatic" data-price="94">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/valentino.jpg" alt="Valentino"></div>
+                <div class="product-info">
+                    <p class="product-name">Valentino</p>
+                    <p class="product-type">Aromatic</p>
+                    <div class="product-footer">
+                        <span class="product-price">$94</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="11" data-name="Invictus" data-type="aromatic" data-price="88">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/invictus.jpg" alt="Invictus"></div>
+                <div class="product-info">
+                    <p class="product-name">Invictus</p>
+                    <p class="product-type">Aromatic</p>
+                    <div class="product-footer">
+                        <span class="product-price">$88</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="12" data-name="Spicebomb" data-type="fresh" data-price="95">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/spicebomb.jpg" alt="Spicebomb"></div>
+                <div class="product-info">
+                    <p class="product-name">Spicebomb</p>
+                    <p class="product-type">Fresh</p>
+                    <div class="product-footer">
+                        <span class="product-price">$95</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="13" data-name="Eternity" data-type="fresh" data-price="80">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/eternity.jpg" alt="Eternity"></div>
+                <div class="product-info">
+                    <p class="product-name">Eternity</p>
+                    <p class="product-type">Fresh</p>
+                    <div class="product-footer">
+                        <span class="product-price">$80</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="14" data-name="Boss" data-type="woody" data-price="84">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/boss.jpg" alt="Boss"></div>
+                <div class="product-info">
+                    <p class="product-name">Boss</p>
+                    <p class="product-type">Woody</p>
+                    <div class="product-footer">
+                        <span class="product-price">$84</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="15" data-name="Uomo" data-type="woody" data-price="110">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/uomo.webp" alt="Uomo"></div>
+                <div class="product-info">
+                    <p class="product-name">Uomo</p>
+                    <p class="product-type">Woody</p>
+                    <div class="product-footer">
+                        <span class="product-price">$110</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="16" data-name="Jaguar" data-type="fresh" data-price="75">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/jaguar.webp" alt="Jaguar"></div>
+                <div class="product-info">
+                    <p class="product-name">Jaguar</p>
+                    <p class="product-type">Fresh</p>
+                    <div class="product-footer">
+                        <span class="product-price">$75</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="17" data-name="Eros" data-type="aromatic" data-price="125">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/eros.jpg" alt="Eros"></div>
+                <div class="product-info">
+                    <p class="product-name">Eros</p>
+                    <p class="product-type">Aromatic</p>
+                    <div class="product-footer">
+                        <span class="product-price">$125</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="18" data-name="Bad Boy" data-type="woody" data-price="130">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/badboy.webp" alt="Bad Boy"></div>
+                <div class="product-info">
+                    <p class="product-name">Bad Boy</p>
+                    <p class="product-type">Woody</p>
+                    <div class="product-footer">
+                        <span class="product-price">$130</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="19" data-name="Scandal" data-type="aromatic" data-price="115">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/scandal.jpg" alt="Scandal"></div>
+                <div class="product-info">
+                    <p class="product-name">Scandal</p>
+                    <p class="product-type">Aromatic</p>
+                    <div class="product-footer">
+                        <span class="product-price">$115</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="20" data-name="Gentleman" data-type="woody" data-price="140">
+                <span class="sale-badge">BUY 2 GET 1 FREE</span>
+                <div class="product-image"><img src="images/gentelman.jpg" alt="Gentleman"></div>
+                <div class="product-info">
+                    <p class="product-name">Gentleman</p>
+                    <p class="product-type">Woody</p>
+                    <div class="product-footer">
+                        <span class="product-price">$140</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                    <button class="btn-add-wishlist">♡ Wishlist</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Fragrance Co.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

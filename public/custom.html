@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Your Perfume - Fragrance Co.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Fragrance Co.</div>
+        <div class="nav-links">
+            <a href="index.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-icons">
+            <a href="wishlist.html">📋 Wishlist <span id="wishlist-count">0</span></a>
+            <a href="cart.html">🛒 Cart <span id="cart-count">0</span></a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Build Your Own Perfume</h1>
+        <p>Choose your scent layers and create something unique</p>
+    </section>
+
+    <div class="container">
+
+        <form id="custom-form" class="custom-form">
+
+            <!-- Step 1: Name -->
+            <div class="step">
+                <h2>1. Name Your Perfume</h2>
+                <input type="text" id="custom-name" placeholder="e.g. Midnight Storm" required>
+            </div>
+
+            <!-- Step 2: Bottle Size -->
+            <div class="step">
+                <h2>2. Choose Bottle Size</h2>
+                <div class="option-group" id="size-options">
+                    <div class="option" data-value="30ml" data-price="40">
+                        <span class="option-label">30ml</span>
+                        <span class="option-price">+$40</span>
+                    </div>
+                    <div class="option" data-value="50ml" data-price="60">
+                        <span class="option-label">50ml</span>
+                        <span class="option-price">+$60</span>
+                    </div>
+                    <div class="option" data-value="100ml" data-price="90">
+                        <span class="option-label">100ml</span>
+                        <span class="option-price">+$90</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: Top Note -->
+            <div class="step">
+                <h2>3. Top Note <small>(what you smell first)</small></h2>
+                <div class="option-group" id="top-options">
+                    <div class="option" data-value="Citrus" data-price="10">
+                        <span class="option-emoji">🍋</span>
+                        <span class="option-label">Citrus</span>
+                        <span class="option-price">+$10</span>
+                    </div>
+                    <div class="option" data-value="Pepper" data-price="10">
+                        <span class="option-emoji">🌶️</span>
+                        <span class="option-label">Pepper</span>
+                        <span class="option-price">+$10</span>
+                    </div>
+                    <div class="option" data-value="Mint" data-price="10">
+                        <span class="option-emoji">🌿</span>
+                        <span class="option-label">Mint</span>
+                        <span class="option-price">+$10</span>
+                    </div>
+                    <div class="option" data-value="Bergamot" data-price="15">
+                        <span class="option-emoji">🍊</span>
+                        <span class="option-label">Bergamot</span>
+                        <span class="option-price">+$15</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4: Heart Note -->
+            <div class="step">
+                <h2>4. Heart Note <small>(the main scent)</small></h2>
+                <div class="option-group" id="heart-options">
+                    <div class="option" data-value="Rose" data-price="20">
+                        <span class="option-emoji">🌹</span>
+                        <span class="option-label">Rose</span>
+                        <span class="option-price">+$20</span>
+                    </div>
+                    <div class="option" data-value="Jasmine" data-price="20">
+                        <span class="option-emoji">🌸</span>
+                        <span class="option-label">Jasmine</span>
+                        <span class="option-price">+$20</span>
+                    </div>
+                    <div class="option" data-value="Lavender" data-price="15">
+                        <span class="option-emoji">💜</span>
+                        <span class="option-label">Lavender</span>
+                        <span class="option-price">+$15</span>
+                    </div>
+                    <div class="option" data-value="Oud" data-price="30">
+                        <span class="option-emoji">🪵</span>
+                        <span class="option-label">Oud</span>
+                        <span class="option-price">+$30</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 5: Base Note -->
+            <div class="step">
+                <h2>5. Base Note <small>(the lasting scent)</small></h2>
+                <div class="option-group" id="base-options">
+                    <div class="option" data-value="Musk" data-price="15">
+                        <span class="option-emoji">🌑</span>
+                        <span class="option-label">Musk</span>
+                        <span class="option-price">+$15</span>
+                    </div>
+                    <div class="option" data-value="Sandalwood" data-price="20">
+                        <span class="option-emoji">🪵</span>
+                        <span class="option-label">Sandalwood</span>
+                        <span class="option-price">+$20</span>
+                    </div>
+                    <div class="option" data-value="Vanilla" data-price="15">
+                        <span class="option-emoji">🍦</span>
+                        <span class="option-label">Vanilla</span>
+                        <span class="option-price">+$15</span>
+                    </div>
+                    <div class="option" data-value="Amber" data-price="20">
+                        <span class="option-emoji">🟠</span>
+                        <span class="option-label">Amber</span>
+                        <span class="option-price">+$20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="step summary-box">
+                <h2>Your Perfume</h2>
+                <div id="summary-content">
+                    <p class="summary-line">Name: <span id="sum-name">—</span></p>
+                    <p class="summary-line">Size: <span id="sum-size">—</span></p>
+                    <p class="summary-line">Top Note: <span id="sum-top">—</span></p>
+                    <p class="summary-line">Heart Note: <span id="sum-heart">—</span></p>
+                    <p class="summary-line">Base Note: <span id="sum-base">—</span></p>
+                    <p class="summary-line total-line">Total: <span id="sum-total">$0</span></p>
+                </div>
+                <button type="submit" id="add-custom-to-cart">Add to Cart</button>
+                <button type="button" id="add-custom-to-wishlist" style="margin-top: 10px; border-color: #555;">♡ Add to Wishlist</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>© 2024 Fragrance Co.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
